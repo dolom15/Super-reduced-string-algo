@@ -1,0 +1,1 @@
+# Super-reduced-string-algo This C# program reads a string and repeatedly removes pairs of adjacent matching characters until no more such pairs exist. If the final string is empty, it outputs **"Empty String"**; otherwise, it returns the reduced string.

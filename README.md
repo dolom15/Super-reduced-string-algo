@@ -1,1 +1,0 @@
-# Super-reduced-string-algo
